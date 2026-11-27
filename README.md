@@ -1,11 +1,17 @@
 
 
 
+
 <p align="center">
   
-<img width="632" height="395" alt="bb6d441606bf7101e146fd0e55ca9822" src="https://github.com/user-attachments/assets/4203f39b-a3c5-48f8-a84a-ada7e6c4dc2f" />
+<img width="939" height="436" alt="Screenshot 2026-11-26 7 42 30 PM" src="https://github.com/user-attachments/assets/b53f30c9-7e89-4b6b-a687-ab3437b8e6e9" />
 
 
 </p>
 
 
+<p align="center">
+
+eye contact tho #shipdat
+
+</p>
