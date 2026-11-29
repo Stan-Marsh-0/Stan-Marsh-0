@@ -4,13 +4,9 @@
 
 <p align="center">
   
-<img width="939" height="436" alt="Screenshot 2026-11-26 7 42 30 PM" src="https://github.com/user-attachments/assets/b53f30c9-7e89-4b6b-a687-ab3437b8e6e9" />
+[Screen recording 2026-11-28 7.36.56 PM.webm](https://github.com/user-attachments/assets/1d3975be-d340-4a31-b42c-b9fe15b8dfc2)
 
 
 </p>
 
 
-<p align="center"> eye contact tho #shipdat
-
-
-</p>
